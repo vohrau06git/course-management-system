@@ -2,7 +2,7 @@
 #include<conio.h>
 int main(){
 FILE*file=fopen("example3.txt","r");
-if(file==NULL){
+if(file==NULL)
 perror("Error opening file");
 return 1;
 }
